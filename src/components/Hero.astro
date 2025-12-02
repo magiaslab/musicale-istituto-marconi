@@ -1,17 +1,13 @@
 ---
-import { Image } from 'astro:assets';
 ---
 
 <section class="relative h-[80vh] min-h-[600px] flex items-center justify-center overflow-hidden">
   <!-- Background Image with Overlay -->
   <div class="absolute inset-0 z-0">
-    <Image 
+    <img 
       src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=2070&auto=format&fit=crop" 
       alt="Orchestra Studentesca" 
-      width={2070}
-      height={1380}
       class="w-full h-full object-cover"
-      loading="eager"
     />
     <div class="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
   </div>
