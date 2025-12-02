@@ -1,0 +1,42 @@
+---
+import { Image } from 'astro:assets';
+---
+
+<section class="relative h-[80vh] min-h-[600px] flex items-center justify-center overflow-hidden">
+  <!-- Background Image with Overlay -->
+  <div class="absolute inset-0 z-0">
+    <Image 
+      src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=2070&auto=format&fit=crop" 
+      alt="Orchestra Studentesca" 
+      width={2070}
+      height={1380}
+      class="w-full h-full object-cover"
+      loading="eager"
+    />
+    <div class="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
+  </div>
+
+  <!-- Content -->
+  <div class="relative z-10 container mx-auto px-4 text-center text-white">
+    <h1 class="text-5xl md:text-7xl font-bold mb-6 tracking-tight">
+      Il talento inizia <span class="text-accent">con una nota.</span>
+    </h1>
+    <p class="text-xl md:text-2xl mb-10 max-w-2xl mx-auto font-light text-gray-100">
+      Un percorso triennale d'eccellenza che diventa materia curricolare ed esame di stato.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a 
+        href="#iscrizione" 
+        class="bg-accent hover:bg-yellow-600 text-primary font-bold py-4 px-8 rounded-full transition-all transform hover:scale-105 shadow-lg"
+      >
+        Scopri il percorso
+      </a>
+      <a 
+        href="#strumenti" 
+        class="bg-transparent border-2 border-white hover:bg-white/10 text-white font-semibold py-4 px-8 rounded-full transition-all"
+      >
+        I nostri strumenti
+      </a>
+    </div>
+  </div>
+</section>

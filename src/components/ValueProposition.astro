@@ -1,0 +1,47 @@
+---
+import { Brain, Users, Trophy } from 'lucide-react';
+---
+
+<section class="py-20 bg-white">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Perché scegliere la musica?</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">Un percorso che va oltre lo studio dello strumento, formando la mente e il carattere.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Card 1 -->
+      <div class="bg-background p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 text-center group">
+        <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-blue-50 text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+          <Brain size={32} />
+        </div>
+        <h3 class="text-xl font-bold text-primary mb-3">Sviluppo Integrale</h3>
+        <p class="text-gray-600 leading-relaxed">
+          Integra aspetti tecnico-pratici con quelli teorici, storici e culturali. Potenzia memoria, concentrazione e logica matematica.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-background p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 text-center group">
+        <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-blue-50 text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+          <Users size={32} />
+        </div>
+        <h3 class="text-xl font-bold text-primary mb-3">Inclusione</h3>
+        <p class="text-gray-600 leading-relaxed">
+          Un'occasione di crescita per tutti, con particolare attenzione all'integrazione degli alunni in situazioni di svantaggio (Art. 1).
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-background p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 text-center group">
+        <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-blue-50 text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+          <Trophy size={32} />
+        </div>
+        <h3 class="text-xl font-bold text-primary mb-3">Eccellenza Curricolare</h3>
+        <p class="text-gray-600 leading-relaxed">
+          Lo strumento è materia curricolare per il triennio e oggetto di Esame di Stato, con valutazione periodica e finale (Art. 10).
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import ValueProposition from '../components/ValueProposition.astro';
+import InstrumentGrid from '../components/InstrumentGrid';
+import StudyPlan from '../components/StudyPlan.astro';
+import Showcase from '../components/Showcase.astro';
+import RegistrationTimeline from '../components/RegistrationTimeline.astro';
+import FAQ from '../components/FAQ';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Indirizzo Musicale - Istituto Marconi">
+	<main>
+		<Hero />
+		<ValueProposition />
+    <StudyPlan />
+		<InstrumentGrid client:visible />
+		<Showcase />
+		<RegistrationTimeline />
+		<FAQ client:visible />
+	</main>
+	<Footer />
+</Layout>

@@ -1,0 +1,81 @@
+---
+import { Clock, BookOpen, Music2, Users2 } from 'lucide-react';
+---
+
+<section class="py-20 bg-white">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Il Piano di Studi</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">
+        Un percorso formativo completo di 3 ore settimanali (99 ore annuali), strutturato per garantire una crescita musicale a 360 gradi.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+      <!-- Lezione Strumento -->
+      <div class="bg-blue-50 rounded-2xl p-8 border border-blue-100 relative overflow-hidden group hover:shadow-lg transition-all">
+        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+          <Music2 size={100} class="text-primary" />
+        </div>
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-md">
+            <span class="font-bold text-xl">1h</span>
+          </div>
+          <h3 class="text-xl font-bold text-primary">Strumento</h3>
+        </div>
+        <p class="text-gray-700 leading-relaxed">
+          Lezione individuale o a piccoli gruppi (2-3 alunni) per acquisire la tecnica strumentale specifica. Un momento dedicato alla cura del suono e della postura.
+        </p>
+      </div>
+
+      <!-- Teoria e Lettura -->
+      <div class="bg-yellow-50 rounded-2xl p-8 border border-yellow-100 relative overflow-hidden group hover:shadow-lg transition-all">
+        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+          <BookOpen size={100} class="text-accent" />
+        </div>
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-12 h-12 bg-accent text-white rounded-xl flex items-center justify-center shadow-md">
+            <span class="font-bold text-xl">1h</span>
+          </div>
+          <h3 class="text-xl font-bold text-primary">Teoria e Lettura</h3>
+        </div>
+        <p class="text-gray-700 leading-relaxed">
+          Alfabetizzazione musicale, lettura ritmica e melodica, ear training. Fondamentale per imparare a "leggere e scrivere" la musica con consapevolezza.
+        </p>
+      </div>
+
+      <!-- Musica d'Insieme -->
+      <div class="bg-blue-50 rounded-2xl p-8 border border-blue-100 relative overflow-hidden group hover:shadow-lg transition-all">
+        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+          <Users2 size={100} class="text-primary" />
+        </div>
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-md">
+            <span class="font-bold text-xl">1h</span>
+          </div>
+          <h3 class="text-xl font-bold text-primary">Musica d'Insieme</h3>
+        </div>
+        <p class="text-gray-700 leading-relaxed">
+          Il cuore del progetto: prove d'orchestra, ensemble e musica da camera. Qui si impara ad ascoltare gli altri e a costruire un suono comune.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-12 bg-gray-50 rounded-xl p-6 md:p-8 max-w-4xl mx-auto border border-gray-200">
+      <div class="flex flex-col md:flex-row gap-6 items-start">
+        <div class="bg-white p-3 rounded-full shadow-sm text-accent shrink-0">
+          <Clock size={32} />
+        </div>
+        <div>
+          <h4 class="text-lg font-bold text-primary mb-2">Organizzazione Oraria</h4>
+          <p class="text-gray-600 leading-relaxed">
+            Le lezioni si svolgono in orario pomeridiano (generalmente Lunedì, Mercoledì, Venerdì). 
+            Gli orari delle lezioni individuali vengono concordati con i docenti all'inizio dell'anno, cercando di conciliare le esigenze didattiche con quelle delle famiglie.
+            <br/><br/>
+            <span class="font-semibold text-primary">Nota bene:</span> La frequenza è obbligatoria e ha la priorità su altre attività extrascolastiche.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

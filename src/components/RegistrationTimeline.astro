@@ -1,0 +1,75 @@
+---
+import { Calendar, Music, CheckCircle } from 'lucide-react';
+
+const steps = [
+  {
+    icon: Calendar,
+    title: "Iscrizione Online",
+    date: "Gennaio",
+    description: "Compila il modulo di iscrizione sul portale del Ministero. Indica l'ordine di preferenza per i 4 strumenti (Pianoforte, Clarinetto, Chitarra, Flauto). La scelta è indicativa ma non vincolante per l'assegnazione."
+  },
+  {
+    icon: Music,
+    title: "Prova Attitudinale",
+    date: "Febbraio",
+    description: "Nessuna conoscenza musicale richiesta. Il test (Art. 3) valuta: 4 test ritmici, 6 test di discriminazione altezze, 4 test di memoria tonale, 2 test di vocalità e prova di manualità fisica specifica per ogni strumento."
+  },
+  {
+    icon: CheckCircle,
+    title: "Pubblicazione Graduatorie",
+    date: "Marzo",
+    description: "La Commissione stila la graduatoria basandosi sui punteggi dei test e delle prove fisiche. Gli ammessi hanno 10 giorni per confermare o rinunciare. L'assegnazione dello strumento è insindacabile."
+  }
+];
+---
+
+<section id="iscrizione" class="py-20 bg-gray-50">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Come Iscriversi</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">Un percorso semplice e trasparente per entrare a far parte della nostra orchestra.</p>
+    </div>
+
+    <div class="max-w-4xl mx-auto">
+      <div class="relative">
+        <!-- Vertical Line -->
+        <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-gray-200 transform md:-translate-x-1/2"></div>
+
+        <div class="space-y-12">
+          {steps.map((step, index) => (
+            <div class={`relative flex flex-col md:flex-row gap-8 ${index % 2 === 0 ? 'md:flex-row-reverse' : ''}`}>
+              
+              <!-- Content Side -->
+              <div class="flex-1 ml-12 md:ml-0">
+                <div class={`bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative ${index % 2 === 0 ? 'md:text-left' : 'md:text-right'}`}>
+                  <!-- Arrow for Desktop -->
+                  <div class={`hidden md:block absolute top-6 w-4 h-4 bg-white border-t border-l border-gray-100 transform rotate-45 ${index % 2 === 0 ? '-left-2 border-r-0 border-b-0' : '-right-2 border-l-0 border-t-0 border-r border-b'}`}></div>
+                  
+                  <span class="inline-block px-3 py-1 bg-blue-50 text-primary text-sm font-bold rounded-full mb-3">
+                    {step.date}
+                  </span>
+                  <h3 class="text-xl font-bold text-primary mb-2">{step.title}</h3>
+                  <p class="text-gray-600">{step.description}</p>
+                </div>
+              </div>
+
+              <!-- Center Icon -->
+              <div class="absolute left-0 md:left-1/2 w-8 h-8 bg-accent rounded-full border-4 border-white shadow-md transform md:-translate-x-1/2 flex items-center justify-center z-10">
+                <step.icon size={14} class="text-white" />
+              </div>
+
+              <!-- Empty Side for Balance -->
+              <div class="flex-1 hidden md:block"></div>
+            </div>
+          ))}
+        </div>
+      </div>
+      
+      <div class="mt-16 text-center">
+        <a href="#" class="inline-block bg-primary hover:bg-blue-900 text-white font-bold py-4 px-10 rounded-full transition-all transform hover:scale-105 shadow-lg">
+          Vai al portale iscrizioni
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
